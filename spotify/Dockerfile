@@ -5,16 +5,16 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # hadolint ignore=DL3003
 RUN \
     apk add --no-cache \
-        libssl3=3.5.9-r0 \
-        libcrypto3=3.5.9-r0 \
+        libssl3=3.5.10-r0 \
+        libcrypto3=3.5.10-r0 \
     && apk add --no-cache --virtual .build-dependencies \
         build-base=0.5-r4 \
         cargo=1.96.1-r0 \
-        git=2.54.0-r0 \
+        git=2.54.1-r0 \
         protobuf-dev=31.1-r1 \
         pulseaudio-dev=17.0-r7 \
         cmake=4.2.3-r0 \
-        openssl-dev=3.5.9-r0 \
+        openssl-dev=3.5.10-r0 \
     \
     && apk add --no-cache \
         pulseaudio=17.0-r7 \
